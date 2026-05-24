@@ -1,0 +1,7 @@
+while wait(1) do
+    for _, item in pairs(game.Workspace:GetChildren()) do
+        if item.Name == "Medical" then
+            item.CFrame = game.Players.LocalPlayer.Character.HumanoidRootPart.CFrame
+        end
+    end
+end
